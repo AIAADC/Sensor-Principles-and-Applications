@@ -47,3 +47,9 @@
 ---
 
 整理更新：2026-11-03 · [返回大三课程导航](https://github.com/AIAADC/Resources-for-junior-in-AIA)
+
+---
+
+## 致谢与维护贡献者
+
+- **GitHub 维护贡献者**：`@SaltTfry`、`@WenNinghan`。
